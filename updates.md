@@ -2,6 +2,7 @@
 
 ## En desarrollo — 2026-12-14
 
+- Creada la carpeta `src/loading_screen/` con el archivo vacío `pantalla-de-carga.js`, preparado para implementar la pantalla de carga.
 - PixiJS instalado como dependencia del proyecto; versión instalada comprobada: `8.23.0`.
 - Importada la clase `Application` y creada la instancia `juego` en `src/main.js`.
 - Esbozada la función `iniciarJuego()` para configurar un canvas de 1920 × 1080 y añadirlo al HTML.
